@@ -14,5 +14,9 @@
     "forecasting"
   ],
   "homepage": "https://rainbowstats.com/",
-  "license": "MIT"
+  "license": "MIT",  "repository": "https://github.com/wigoe/rainbowstats-claude-plugin",
+  "documentationUrl": "https://rainbowstats.com/PluginInstruction.html",
+  "privacyPolicyUrl": "https://rainbowstats.com/privacy.html",
+  "supportUrl": "https://rainbowstats.com/contact.html",
+  "termsOfServiceUrl": "https://rainbowstats.com/terms.html",
 }
