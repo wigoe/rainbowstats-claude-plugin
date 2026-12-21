@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rainbowstats": {
+      "type": "http",
+      "url": "https://rainbowstats.com/mcp"
+    }
+  }
+}
